@@ -127,6 +127,28 @@ An intentional spray-gun/vehicle intersection was tested. MoveIt detected the co
 
 Collision checking is performed against the simulated geometry and does not constitute physical industrial safety certification.
 
+## Visuals
+
+### Simulation Gallery
+
+<table>
+  <tr>
+    <td width="50%"><img src="media/images/01-cell-overview.png" alt="Painting cell overview"/><br/><sub><b>1. Painting cell overview</b><br/>ABB IRB 4600 on a 7.4 m linear rail with the vehicle on a turntable</sub></td>
+    <td width="50%"><img src="media/images/02-near-side-roof.png" alt="Near-side roof painting"/><br/><sub><b>2. Near-side roof painting</b><br/>7 stripes, 40 waypoints</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="media/images/03-far-side-roof.png" alt="Far-side roof painting"/><br/><sub><b>3. Far-side roof painting</b><br/>Vehicle rotated 180&deg; on the turntable, 7 stripes, 42 waypoints</sub></td>
+    <td width="50%"><img src="media/images/04-near-side-door.png" alt="Near-side door painting"/><br/><sub><b>4. Near-side door painting</b><br/>1.0 m vehicle slide with sideways spray-gun orientation</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="media/images/05-waypoints.png" alt="Surface-based waypoints"/><br/><sub><b>5. Surface-based waypoint generation</b><br/>Ray-casting on the vehicle mesh with 0.28 m standoff</sub></td>
+    <td width="50%"><img src="media/images/06-collision-test.png" alt="Collision checking"/><br/><sub><b>6. Collision checking</b><br/>Intentional gun/vehicle intersection rejected by MoveIt</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="media/images/07-painting-trail.png" alt="Painting trail"/><br/><sub><b>7. Painting trail visualization</b><br/>Spray path trace (not real paint deposition)</sub></td>
+    <td width="50%"><img src="media/images/08-final-result.png" alt="Final result"/><br/><sub><b>8. Completed workflow</b><br/>18 stripes, 136 waypoints in total</sub></td>
+  </tr>
+</table>
 ## Simulation Results
 
 The completed simulated painting workflow produced the following results:
