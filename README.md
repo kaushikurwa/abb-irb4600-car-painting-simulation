@@ -149,6 +149,7 @@ Collision checking is performed against the simulated geometry and does not cons
     <td width="50%"><img src="media/images/08-final-result.png" alt="Final result"/></td>
   </tr>
 </table>
+
 ## Simulation Results
 
 The completed simulated painting workflow produced the following results:
