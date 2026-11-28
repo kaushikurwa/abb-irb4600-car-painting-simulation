@@ -1,8 +1,10 @@
 # ABB IRB 4600 Automotive Painting Simulation
 
-A ROS 2 and MoveIt2 based simulation of an automotive robotic painting cell using an ABB IRB 4600 industrial robot mounted on a linear rail.
+A ROS 2 and MoveIt2-based simulation of an automotive robotic painting cell using an ABB IRB 4600 industrial robot mounted on a linear rail.
 
 The system generates surface-based painting waypoints from a 3D vehicle model and executes collision-aware robot trajectories to simulate automated painting of the vehicle roof and near-side door.
+
+Check out the report and more images here: https://drive.google.com/drive/folders/1fl1zFJ3mvAuWB92Bf2D3iWXB8XFUGSyQ?usp=drive_link
 
 ## Project Overview
 
